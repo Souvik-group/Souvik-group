@@ -1,6 +1,19 @@
-# 💫 About Me:
-I'm currently working on.<br>I'm currently learning<br>
+## Hi, I'm Souvik 👋  
+🚀 Python | AI | Backend Developer  
 
+- 🔭 Working on AI Assistants & Automation
+- 🤖 Experience with Whisper, TTS, LLM APIs
+- 🌱 Currently learning advanced backend & system design
+- 💡 Love building real-world tools, not just demos
+
+### 🛠 Tech Stack
+- Python, FastAPI, Flask
+- Whisper, Speech Recognition, TTS
+- Firebase, REST APIs
+- Git, Linux
+
+### 📌 Featured Projects
+⬇️ Check my pinned repositories below
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://[facebook.com/souvik patra](https://www.facebook.com/Souvikpatra.0101)) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/souvik-patra-b0b900319) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Souvik Patra) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:souvikpatra066@gmail.com) 
